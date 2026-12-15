@@ -97,7 +97,7 @@
 			<div id = 'contact-box' class = 'content-box'>
 				<h1> Contact &amp; Collaboration </h1>
 				<p>
-					If you are an undergraduate or master's student at Columbia interested in working with me or our lab, I typically look for students through the research fair at the beginning of each semester.
+					If you are an undergraduate or master's student at Columbia interested in working with me or our lab, I typically look for student collaborators through the research fair at the beginning of each semester.
 					I would also suggest taking Professor McKeown's <a href="https://www.cs.columbia.edu/~kathy/coms6975.html">language generation and summarization seminar</a> this Fall, which involves research-based projects advised by her and students in our lab.
 					<br><br>
 					If you are otherwise interested in talking about research or potential collaborations, please reach out to me over email!
@@ -193,15 +193,37 @@
 				<h2> Updates </h2>
 				<ul class="updates-list">
 					<!--
-					Add new updates to the TOP of this list, one <li> per entry:
+					Add new updates to the TOP of this list, one <li> per entry.
+
+					Expandable entry (has a longer description behind the arrow):
 					<li class="update-item">
-						<span class="update-date">Mon YYYY</span>
-						<span class="update-text">Your update text here.</span>
+						<details>
+							<summary>
+								<span class="update-date">Mon YYYY</span>
+								<span class="update-text">Your short blurb here.</span>
+							</summary>
+							<p class="update-long">Your longer description here.</p>
+						</details>
+					</li>
+
+					Simple entry (no arrow, nothing to expand into):
+					<li class="update-item">
+						<p class="update-simple">
+							<span class="update-date">Mon YYYY</span>
+							<span class="update-text">Your short blurb here.</span>
+						</p>
 					</li>
 					-->
 					<li class="update-item">
-						<span class="update-date">Aug 2026</span>
-						<span class="update-text">I'll be attending EMNLP 2026 in Budapest!</span>
+						<details>
+							<summary>
+								<span class="update-date">Aug 2026</span>
+								<span class="update-text">I'll be attending EMNLP 2026 in Budapest!</span>
+							</summary>
+							<p class="update-long placeholder-text">
+								Three papers were accepted to EMNLP: <em> Retrieval Sensitivity to Identity Signals in Queries </em>, <em>Probing Fine-Grained Stereotypes and Trait Structure in Large Language Models </em> (Findings), and <em>CorpusLens: LLMs as Data Analysis Facilitators in the Social, Humanistic, and Language Sciences </em> (Demo).
+							</p>
+						</details>
 					</li>
 				</ul>
 			</aside>
