@@ -269,36 +269,60 @@ button:focus-visible {
 	margin-bottom: var(--space-4);
 }
 
+/* Tinted boxes: title on the left, description on the right. Each fill is
+   the color of the matching publication tag. */
 #research-box {
-	display: flex;
-	flex-direction: column;
+	/* + box padding + column gap = the bio text's left edge */
+	--research-title-w: 10.75rem;
 }
 
 .research-interest {
-	border: 1px solid var(--color-border);
-	border-left: 4px solid var(--color-border);
-	border-radius: var(--radius-md);
-	background-color: var(--color-bg-alt);
-	box-shadow: var(--shadow-sm);
+	display: grid;
+	grid-template-columns: var(--research-title-w) minmax(0, 1fr);
+	column-gap: var(--space-4);
+	align-items: center;
 
 	padding: var(--space-4);
 	margin-bottom: var(--space-3);
+	border-radius: var(--radius-sm);
+	background-color: var(--color-bg-alt);
 }
 
-.research-interest[data-field="soc"] { border-left-color: var(--color-tag-soc); }
-.research-interest[data-field="p"]   { border-left-color: var(--color-tag-p); }
-.research-interest[data-field="ps"]  { border-left-color: var(--color-tag-ps); }
+.research-interest[data-field="soc"] { background-color: var(--color-tag-soc-bg); }
+.research-interest[data-field="p"]   { background-color: var(--color-tag-p-bg); }
+.research-interest[data-field="ps"]  { background-color: var(--color-tag-ps-bg); }
 
 .research-interest h2 {
-	margin: 0 0 var(--space-2);
+	margin: 0;
 	font-size: 1.15rem;
+	line-height: 1.4;
+	text-wrap: balance;
+	text-align: center;
 	color: var(--color-heading);
 }
 
-.research-interest p {
+.research-interest[data-field="soc"] h2 { color: var(--color-tag-soc); }
+.research-interest[data-field="p"] h2   { color: var(--color-tag-p); }
+.research-interest[data-field="ps"] h2  { color: var(--color-tag-ps); }
+
+#research-box p {
 	margin: 0;
-	color: var(--color-ink-muted);
 	line-height: 1.65;
+}
+
+#research-box .research-note {
+	margin-top: var(--space-4);
+}
+
+@media (max-width: 1000px) {
+	.research-interest {
+		grid-template-columns: 1fr;
+		row-gap: var(--space-2);
+	}
+
+	.research-interest h2 {
+		text-align: left;
+	}
 }
 
 /* ==========================================================================
